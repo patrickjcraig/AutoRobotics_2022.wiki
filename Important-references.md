@@ -1,0 +1,1 @@
+Datasheet for MSP432:https://academics.uccs.edu/mlaubhan/common/MSP432/slau356e.pdf
